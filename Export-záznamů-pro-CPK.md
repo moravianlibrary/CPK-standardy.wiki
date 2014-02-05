@@ -123,3 +123,5 @@ Mapování statusů jednotky:
     <td>nespecifikováno, jiný status</td>
   </tr>
 </table>
+
+Výše uvedené statusy jsou důležité hlavně pro VDK, pro CPK jsou klíčové P a A, ostatní se berou jako nedostupné, ale bylo by lepší je předávat, na straně CPK pak jdou odfiltrovat v případě potřeby. Doba za jakou je kniha dostupná se vyjádří počtem hodin v podpoli $a (dostupnost). 
