@@ -31,6 +31,26 @@
     <td>$y</td>
     <td>rok</td>
   </tr>
+  <tr>
+    <td>$l</td>
+    <td>dílčí knihovna (vychází z údajů v Alephu, pro CPK není nutné)</td>
+  </tr>
+  <tr>
+    <td>$r</td>
+    <td>sbírka (vychází z údajů v Alephu, pro CPK není nutné)</td>
+  </tr>
+  <tr>
+    <td>$s</td>
+    <td>status jednotky</td>
+  </tr>
+  <tr>
+    <td>$n</td>
+    <td>počet výpůjček (vychází z údajů v Alephu, pro CPK není nutné, ale pomohlo by při stanovování relevance, nemusí být aktualizováno příliš často, stačí třeba 1x ročně)</td>
+  </tr>
+  <tr>
+    <td>$p</td>
+    <td>poznámka o xerokopii (pro CPK není nutné)</td>
+  </tr>
 </table>
 
 ### Standard pro CPK
