@@ -77,4 +77,49 @@ Standard pro CPK je rozšířením standardu pro VDK a RD.cz.
     <td>$g</td>
     <td>další určení oddělení nebo pobočky v případě, že dvě úrovně nestačí.</td>
   </tr>
+</table>
+
+Mapování statusů jednotky:
+
 <table>
+  <tr>
+    <th>zkratka</th>
+    <th>popis</th>
+  </tr>
+  <tr>
+    <td>AR</td>
+    <td>archivní exemplář</td>
+  </tr>
+  <tr>
+    <td>P</td>
+    <td>pouze prezenčně</td>
+  </tr>
+  <tr>
+    <td>A</td>
+    <td>absenčně</td>
+  </tr>
+  <tr>
+    <td>Z</td>
+    <td>ztráta</td>
+  </tr>
+  <tr>
+    <td>V</td>
+    <td>vyřazeno</td>
+  </tr>
+  <tr>
+    <td>O</td>
+    <td>odpis</td>
+  </tr>
+  <tr>
+    <td>RZ</td>
+    <td>rezervni exemplář</td>
+  </tr>
+  <tr>
+    <td>ZP</td>
+    <td>ve zpracování</td>
+  </tr>
+  <tr>
+    <td>ZP</td>
+    <td>nespecifikováno, jiný status</td>
+  </tr>
+</table>
