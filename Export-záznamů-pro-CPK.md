@@ -77,6 +77,10 @@ Standard pro CPK je rozšířením standardu pro VDK a RD.cz.
     <td>$g</td>
     <td>další určení oddělení nebo pobočky v případě, že dvě úrovně nestačí.</td>
   </tr>
+  <tr>
+    <td>$h</td>
+    <td>druhá signatura (umístění ve volném výběru)</td>
+  </tr>
 </table>
 
 Mapování statusů jednotky:
