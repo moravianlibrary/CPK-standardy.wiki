@@ -1,6 +1,27 @@
-## Mapování polí
+* CPK bude získávat bibliografické záznamy obdobně jako nyní souborný katalog, tj prostřednictvím OAI-PMH (nutnost verze 2!!) nebo ftp. Jako součást bibliografických záznamů musí být dodána i informace o všech exemplářích. 
+OAI-PMH je častá cesta, ale je nutné zajistit její trvalé fungování. 
+* Při sklízení záznamů prostřednictvím OAI-PMH je nutné umožnit každé knihovně definovat, co má CPK sklízet, OAI-PMH data provider by měl být přiměřeně konfigurovatelný. Je nutné aby byla dobře vyřešena podpora pro smazané záznamy (nemusí být fyzicky smazané ale jen podle různých kritérií a z různých důvodů skryty před uživateli). Dále je nutno ošetřit aktualizace tak, aby se prostřednictvím OAI-PMH stahovaly jen relevantně aktualizované záznamy (např. není nutné posílat záznamy po nepodstatných hromadných nebo automatických úpravách). Aktualizace musí být posílány i při změně v exemplářích!
+* Předpokládá se stahování aktualizací 1x denně, pravděpodobně v noci (za předpokladu že OAI data provider knihovního systému zůstává po celou noc v provozu). Možné častější aktualizace by vyžadovaly podporu rozlišení času na sekundy, ne jen na dny. 
+* Prostřednictvím OAI-PMH se nepřenáší informace o tom, zda je daný svazek monentálně dostupný - pokud by toto mělo být změněno, je nutné přidat definici dalšího podpole do pole 996!; počítá se s tím, že dostupnost exempláře se zjišťuje prostřednictvím NCIP.
 
-### Standard pro VDK a RD.cz
+
+Návrh specifikace pro přenos údajů o exemplářích je rozšířením specifikace pro Virtuální depozitní knihovnu (VDK), která je sama rozšířením specifikace pro Registr digitalizace. Jde o přidání polí do bibliografického záznamu:
+
+
+## Mapování - pole 990
+
+### Formát záznamu (FMT) - 990
+RP      	Rkp/st.tisk
+SE       	Periodikum
+BK      	Monografie
+GP      	Grafika
+MU    	Hudebnina
+MP     	Mapa
+IZ        	Integrační zdroj
+RS       	RS
+
+
+#### Standard pro VDK a RD.cz
 
 <table>
   <tr>
