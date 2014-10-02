@@ -11,15 +11,17 @@ Návrh specifikace pro přenos údajů o exemplářích je rozšířením specif
 ## Mapování - pole 990
 
 ### Formát záznamu (FMT) - 990
-RP      	Rkp/st.tisk
-SE       	Periodikum
-BK      	Monografie
-GP      	Grafika
-MU    	Hudebnina
-MP     	Mapa
-IZ        	Integrační zdroj
-RS       	RS
 
+<table>
+  <tr><th>kód</th><th>popis</th></tr>
+  <tr><th>RP</th><th>Rukopis / starý tisk</th></tr>
+  <tr><th>SE</th><th>Periodikum</th></tr>
+  <tr><th>BK</th><th>Monografie</th></tr>
+  <tr><th>GP</th><th>Grafika</th></tr>
+  <tr><th>MP</th><th>Hudebnina</th></tr>
+  <tr><th>IZ</th><th>Integrační zdroj</th></tr>
+  <tr><th>RS</th><th>RS</th></tr>
+</table>
 
 #### Standard pro VDK a RD.cz
 
