@@ -1,0 +1,1 @@
+Zde je zveřejněn návrh standardů pro integraci knihovních systémů do centrálního portálu knihoven.
