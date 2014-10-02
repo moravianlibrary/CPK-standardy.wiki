@@ -1,4 +1,4 @@
-## Mapování poli
+## Mapování polí
 
 ### Standard pro VDK a RD.cz
 
