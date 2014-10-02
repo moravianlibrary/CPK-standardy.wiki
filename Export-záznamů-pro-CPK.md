@@ -2,15 +2,13 @@
 OAI-PMH je častá cesta, ale je nutné zajistit její trvalé fungování. 
 * Při sklízení záznamů prostřednictvím OAI-PMH je nutné umožnit každé knihovně definovat, co má CPK sklízet, OAI-PMH data provider by měl být přiměřeně konfigurovatelný. Je nutné aby byla dobře vyřešena podpora pro smazané záznamy (nemusí být fyzicky smazané ale jen podle různých kritérií a z různých důvodů skryty před uživateli). Dále je nutno ošetřit aktualizace tak, aby se prostřednictvím OAI-PMH stahovaly jen relevantně aktualizované záznamy (např. není nutné posílat záznamy po nepodstatných hromadných nebo automatických úpravách). Aktualizace musí být posílány i při změně v exemplářích!
 * Předpokládá se stahování aktualizací 1x denně, pravděpodobně v noci (za předpokladu že OAI data provider knihovního systému zůstává po celou noc v provozu). Možné častější aktualizace by vyžadovaly podporu rozlišení času na sekundy, ne jen na dny. 
-* Prostřednictvím OAI-PMH se nepřenáší informace o tom, zda je daný svazek monentálně dostupný - pokud by toto mělo být změněno, je nutné přidat definici dalšího podpole do pole 996!; počítá se s tím, že dostupnost exempláře se zjišťuje prostřednictvím NCIP.
+* Prostřednictvím OAI-PMH se nepřenáší informace o tom, zda je daný svazek monentálně dostupný! Počítá se s tím, že dostupnost exempláře se zjišťuje prostřednictvím NCIP.
 
 
 Návrh specifikace pro přenos údajů o exemplářích je rozšířením specifikace pro Virtuální depozitní knihovnu (VDK), která je sama rozšířením specifikace pro Registr digitalizace. Jde o přidání polí do bibliografického záznamu:
 
 
-## Mapování - pole 990
-
-### Formát záznamu (FMT) - 990
+## Formát záznamu (v Alephu FMT) -> pole 990
 
 <table>
   <tr><th>kód</th><th>popis</th></tr>
@@ -23,7 +21,8 @@ Návrh specifikace pro přenos údajů o exemplářích je rozšířením specif
   <tr><th>RS</th><th>RS</th></tr>
 </table>
 
-#### Standard pro VDK a RD.cz
+## Exempláře -> pole 996
+### Standard pro VDK a RD.cz
 
 <table>
   <tr>
