@@ -5,21 +5,7 @@ OAI-PMH je častá cesta, ale je nutné zajistit její trvalé fungování.
 * Prostřednictvím OAI-PMH se nepřenáší informace o tom, zda je daný svazek monentálně dostupný! Počítá se s tím, že dostupnost exempláře se zjišťuje prostřednictvím NCIP.
 
 
-Návrh specifikace pro přenos údajů o exemplářích je rozšířením specifikace pro Virtuální depozitní knihovnu (VDK), která je sama rozšířením specifikace pro Registr digitalizace. Jde o přidání polí do bibliografického záznamu:
-
-
-## Formát záznamu (v Alephu FMT) -> pole 990
-
-<table>
-  <tr><th>kód</th><th>popis</th></tr>
-  <tr><th>RP</th><th>Rukopis / starý tisk</th></tr>
-  <tr><th>SE</th><th>Periodikum</th></tr>
-  <tr><th>BK</th><th>Monografie</th></tr>
-  <tr><th>GP</th><th>Grafika</th></tr>
-  <tr><th>MP</th><th>Hudebnina</th></tr>
-  <tr><th>IZ</th><th>Integrační zdroj</th></tr>
-  <tr><th>RS</th><th>RS</th></tr>
-</table>
+Návrh specifikace pro přenos údajů o exemplářích je rozšířením specifikace pro Virtuální depozitní knihovnu (VDK), která je sama rozšířením specifikace pro Registr digitalizace. Jde o přidání pole 996 do bibliografického záznamu:
 
 ## Exempláře -> pole 996
 ### Standard pro VDK a RD.cz
