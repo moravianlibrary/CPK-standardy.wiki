@@ -71,7 +71,7 @@ Jde o další podpole v poli 996.
   </tr>
   <tr>
     <td>$a</td>
-    <td>dostupnost (v hodinách - doba do které je kniha dostupná od objednání. 0 = volný výběr, okamžitě. Pokud má knihovna slovní formulaci, musela by se převádět do číselného tvaru. Údaj má naznačit, jak dlouho se na knihu musí čekat, jestli je dostupná hned, do hodiny nebo dvou, do druhého dne, do týdne - to jsou asi hlavní kategorie, jen převedené do počtu hodin kvůli jednotnosti. Samozřejmě je to orientační)</td>
+    <td>dostupnost (v hodinách - doba do které je kniha dostupná od objednání. 0 = volný výběr, okamžitě. Pokud má knihovna slovní formulaci, musela by se převádět do číselného tvaru. Údaj má naznačit, jak dlouho se na knihu musí čekat, jestli je dostupná hned, do hodiny nebo dvou, do druhého dne, do týdne apod. Převedené do násobků hodin kvůli jednotnosti.)</td>
   </tr>
   <tr>
     <td>$e</td>
@@ -87,11 +87,15 @@ Jde o další podpole v poli 996.
   </tr>
   <tr>
     <td>$h</td>
-    <td>druhá signatura (umístění ve volném výběru)</td>
+    <td>druhá signatura, tj. umístění na regále na studovně (např. dle MDT apod. - může být shodná pro více titulů, obvykle bývá nalepena na hřbetě knihy.)</td>
+  </tr>
+  <tr>
+    <td>$q</td>
+    <td>pokud obsahuje nulu, tak tento exemplář v portálu nezobrazovat</td>
   </tr>
 </table>
 
-Mapování statusů jednotky:
+Mapování statusů jednotky ($s):
 
 <table>
   <tr>
