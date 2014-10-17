@@ -119,20 +119,20 @@ Mapování statusů jednotky ($s):
     <td>ztráta</td>
   </tr>
   <tr>
+    <td>ZP</td>
+    <td>ve zpracování</td>
+  </tr>
+  <tr>
     <td>V</td>
     <td>vyřazeno</td>
   </tr>
   <tr>
-    <td>O</td>
-    <td>odpis</td>
+    <td>PK</td>
+    <td>poškozeno</td>
   </tr>
   <tr>
     <td>RZ</td>
     <td>rezervni exemplář</td>
-  </tr>
-  <tr>
-    <td>ZP</td>
-    <td>ve zpracování</td>
   </tr>
 </table>
 
